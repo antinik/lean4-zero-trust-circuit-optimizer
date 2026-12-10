@@ -46,6 +46,3 @@ Built strictly on **Lean v4.35.0 (`Init`-only)** — zero Mathlib, zero external
 ### Output Artifacts (`certs/`)
 - `certs/client_fp_cert.lean` & `certs/client_fp_cert.olean` — Machine-checked Lean 4 equivalence proof.
 - `certs/optimized_fp_circuit.json` — Optimized circuit ready for downstream proving systems.
-
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
