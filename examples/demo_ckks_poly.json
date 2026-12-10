@@ -1,0 +1,18 @@
+{
+  "mode": "field",
+  "field": "goldilocks",
+  "num_vars": 4,
+  "circuit": {
+    "op": "mul",
+    "a": {
+      "op": "mul",
+      "a": {
+        "op": "mul",
+        "a": {"op": "var", "idx": 0},
+        "b": {"op": "var", "idx": 1}
+      },
+      "b": {"op": "var", "idx": 2}
+    },
+    "b": {"op": "var", "idx": 3}
+  }
+}

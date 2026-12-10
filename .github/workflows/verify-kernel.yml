@@ -1,0 +1,22 @@
+name: Lean 4 Zero-Trust Kernel Audit
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan & Lean v4.35.0
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Run autonomous verification & sorryAx audit
+        run: |
+          ./run_verify.sh examples/eth_bn254_gadget.json
+          ./run_verify.sh examples/demo_multiline_r1cs.json
+          ./run_verify.sh examples/demo_fhe_depth.json
+          ./run_verify.sh examples/demo_bristol.txt

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+certs/*.olean
+certs/client_cert.lean
+certs/client_fp_cert.lean
+certs/optimized_*
